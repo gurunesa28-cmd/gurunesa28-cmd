@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-label="NEBULA.exe signature, end of transmission">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100a20"/><stop offset="1" stop-color="#080711"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#6842a0" stop-opacity="0"/><stop offset=".5" stop-color="#bc94ff"/><stop offset="1" stop-color="#6842a0" stop-opacity="0"/></linearGradient></defs>
+<style>.ring{transform-origin:1075px 75px;animation:spin 24s linear infinite}.signal{animation:signal 3s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes signal{to{opacity:.4}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="1199" height="149" rx="12" fill="url(#bg)" stroke="#654396"/>
+<path d="M0 119Q180 80 360 118T720 117T1200 104" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="40" y="51" fill="#a88bdf" font-size="12" font-weight="700" letter-spacing="3">END OF TRANSMISSION</text>
+<text x="38" y="94" fill="#e6d7ff" font-size="34" font-weight="700">Gurunesan S <tspan fill="#ae7bff" font-size="22">/ NEBULA.exe</tspan></text>
+<text x="850" y="80" fill="#a78ad9" font-size="12" letter-spacing="2">SIGNAL</text></g>
+<circle class="signal" cx="929" cy="75" r="5" fill="#c69cff"/>
+<g class="ring" fill="none" stroke="#a479f1"><ellipse cx="1075" cy="75" rx="59" ry="23" transform="rotate(-25 1075 75)"/><ellipse cx="1075" cy="75" rx="59" ry="23" transform="rotate(35 1075 75)" opacity=".5"/><circle cx="1128" cy="52" r="4" fill="#d4b2ff"/></g>
+<circle cx="1075" cy="75" r="14" fill="#7544c2" stroke="#c6a1ff"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 234" role="img" aria-labelledby="title desc">
+<title id="title">NEBULA terminal introduction</title><desc id="desc">Identity: Gurunesan S. Role: CSE student and developer. Status: learning and building.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#110b20"/><stop offset="1" stop-color="#090711"/></linearGradient>
+<clipPath id="line1"><rect class="type1" x="30" y="65" width="810" height="32"/></clipPath>
+<clipPath id="line2"><rect class="type2" x="30" y="106" width="810" height="32"/></clipPath>
+<clipPath id="line3"><rect class="type3" x="30" y="147" width="810" height="32"/></clipPath></defs>
+<style>
+.type1{animation:t1 12s steps(30,end) infinite}.type2{animation:t2 12s steps(40,end) infinite}.type3{animation:t3 12s steps(35,end) infinite}
+.cursor{animation:blink 1s steps(2,end) infinite}
+@keyframes t1{0%,2%{width:0px}24%,100%{width:810px}}
+@keyframes t2{0%,25%{width:0px}52%,100%{width:810px}}
+@keyframes t3{0%,53%{width:0px}78%,100%{width:810px}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="899" height="233" rx="12" fill="url(#bg)" stroke="#704ca4"/>
+<path d="M0 43H900" stroke="#473164"/>
+<g><circle cx="22" cy="22" r="5" fill="#c591ff"/><circle cx="39" cy="22" r="5" fill="#8154ce"/><circle cx="56" cy="22" r="5" fill="#513476"/></g>
+<g font-family="Consolas,Monaco,monospace" font-size="19">
+<text x="79" y="28" fill="#b99ae7" font-size="13" letter-spacing="2">NEBULA / TERMINAL</text>
+<text x="31" y="89" clip-path="url(#line1)" fill="#e7d8ff"><tspan fill="#ad7aff">›</tspan> identity  = "Gurunesan S"</text>
+<text x="31" y="130" clip-path="url(#line2)" fill="#e7d8ff"><tspan fill="#ad7aff">›</tspan> role      = "CSE student · Developer"</text>
+<text x="31" y="171" clip-path="url(#line3)" fill="#e7d8ff"><tspan fill="#ad7aff">›</tspan> status    = "Learning and building"</text>
+<text x="31" y="211" fill="#ad7aff">›</text><rect class="cursor" x="52" y="194" width="10" height="20" rx="1" fill="#c89dff"/>
+</g></svg>
