@@ -222,14 +222,14 @@ Building software products and AI-powered applications with a focus on practical
 
 * Design and develop full-stack applications
 * Build REST APIs and backend services
-* Integrate AI/ML capabilities into software products
+*  Continuously improve application performance and maintainability
 * Design structured database architectures
 * Implement authentication and application security
 * Develop responsive frontend interfaces
 * Containerize applications using Docker
 * Use Git and GitHub for version control and collaboration
 * Explore cloud-native deployment patterns
-* Continuously improve application performance and maintainability
+
 
 **Skills**
 
@@ -243,7 +243,7 @@ Building software products and AI-powered applications with a focus on practical
 
 | Recognition                | Details                                                                                |
 | -------------------------- | -------------------------------------------------------------------------------------- |
-| **AI / ML Development**    | Built and explored intelligent software solutions using modern AI technologies         |
+|     | Built and explored intelligent software solutions using modern AI technologies         |
 | **Full Stack Development** | Developed end-to-end applications across frontend, backend and database layers         |
 | **Engineering Projects**   | Designed practical software projects focused on real-world problem solving             |
 | **Continuous Learning**    | Consistently expanding expertise across software engineering and emerging technologies |
